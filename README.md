@@ -57,10 +57,5 @@ Systems Engineer at **Amazon Web Services** based in Dublin, working on the **AW
 ### 📌 Featured Projects
 - **[cv-tailor](https://github.com/kubradogmus/cv-tailor)** — a Python CLI that tailors your CV to any job posting using Claude/GPT and provides a deterministic ATS keyword score. Turns hours of manual editing into one command.
 
-### 📊 GitHub Stats
-![Kubra's GitHub stats](https://github-readme-stats.vercel.app/api?username=kubradogmus&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kubradogmus&layout=compact&hide_border=true)
-
 ⭐️ From [Kübra Doğmuş](https://github.com/kubradogmus)
 ```
